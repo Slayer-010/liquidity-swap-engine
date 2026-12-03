@@ -41,7 +41,7 @@ Async **liquidity routing** and **convert/swap** microservice skeleton for Pytho
 ## Install
 
 ```bash
-cd /cursor/stores/self/liquidity-swap-engine
+cd liquidity-swap-engine
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 pip install -e .
@@ -56,7 +56,7 @@ python -m liquidity_swap_engine.examples.smoke
 Or:
 
 ```bash
-python examples/smoke.py
+python liquidity_swap_engine/examples/smoke.py
 ```
 
 ## Live CCXT (API keys)
