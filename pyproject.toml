@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liquidity-swap-engine"
+version = "0.1.0"
+description = "Async liquidity routing and swap microservice skeleton (ccxt)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ccxt>=4.4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["liquidity_swap_engine*"]
